@@ -46,7 +46,7 @@ For one image this is five minutes in any editor. For fifty — a conference pho
 | **Small Photo** 1200w · ≤500 KB · no EXIF | chat/forum spam-fighting size |
 | **WebP** 1600w · ≤500 KB · WebP | modern web export |
 
-Originals stay untouched (results go to a `Pictures/` subfolder), and every run is replayable — next week's photo dump gets the same recipes, one tap. Install: [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe).
+Originals stay untouched (results go to a `Pictures/` subfolder), and every run is replayable — next week's photo dump gets the same recipes, one tap. Install: [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article).
 
 ## The 30-second version
 

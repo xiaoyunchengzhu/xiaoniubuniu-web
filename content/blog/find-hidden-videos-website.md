@@ -66,7 +66,7 @@ Results land grouped as **Video / Audio / Images / Files** with thumbnails and s
 
 Because sniffing and downloading happen in the same app, the awkward parts are already handled: the page's `Referer` and cookies attach to every request (so hotlink-protected assets download cleanly), and HLS streams get assembled into a single MP4 rather than 600 loose fragments — [here's the full m3u8 walkthrough if that part interests you](/blog/download-m3u8-hls-video).
 
-It's free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader). Nothing leaves your device — the scanning is on-device by architecture, not by policy promise.
+It's free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article). Nothing leaves your device — the scanning is on-device by architecture, not by policy promise.
 
 ## What Sniffing Will Never Show You
 

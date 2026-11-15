@@ -81,7 +81,7 @@ That's exactly what I built [WebMedia: Video Downloader](/products/webmedia-vide
 - Hotlink-protected segments work, because the page's `Referer` and cookies ride along with every request.
 - Big files **resume** over HTTP Range instead of restarting when the Wi-Fi hiccups.
 
-It's free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader) (Android 8.0+), and the whole pipeline runs on-device — no server ever sees your links.
+It's free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) (Android 8.0+), and the whole pipeline runs on-device — no server ever sees your links.
 
 ## What None of These Methods Can (or Should) Do
 

@@ -66,6 +66,45 @@ description: "文章摘要，用于列表页和 SEO"
 文章正文（Markdown）...
 ```
 
+## Google Play 推广链接 UTM 规范
+
+主站上所有指向自家应用 Google Play 商店页的链接，统一附加 `referrer` 参数（Play Install Referrer 机制，商店页 URL 不识别 utm_* 查询参数，必须用 `referrer=` 包装并对 `=`/`&` 做百分号编码）：
+
+```
+https://play.google.com/store/apps/details?id=<包名>&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3D<页面标识>
+```
+
+固定值：
+
+| 参数 | 值 | 说明 |
+| --- | --- | --- |
+| utm_source | `xiaoniubuniu` | 主站固定来源（独立站 webmediascanner.xiaoniubuniu.com 用 `webmediascanner`；Reddit/X/YouTube 各自渠道用 `reddit` / `x` / `youtube`） |
+| utm_medium | `referral` | 站内推荐位固定值 |
+
+`utm_campaign` 按推广位置取值：
+
+| 推广位置 | utm_campaign |
+| --- | --- |
+| 首页 | `main_homepage` |
+| 产品介绍页（含 frontmatter `cta_url` 与正文链接） | `product_page` |
+| 博客文章 | `blog_article` |
+| 工具页面 | `tools_page` |
+| 页脚推荐 | `footer_link` |
+| Support 支持页 | `support_page` |
+
+自家包名对照：
+
+- BrowserDrop — `com.xiaoniubuniu.browserdrop`
+- WebMedia: Video Downloader — `com.xiaoniubuniu.mediadownloader`
+- PixTally — `com.xiaoniubuniu.imagerecipe`
+
+注意事项：
+
+- 归因仅在 **Android 端点击**（唤起 Play App 安装）时写入 install referrer，桌面端点击不产生归因；数据量小时 Play Console 可能归入 `Other`。
+- 效果查看：Play Console → Grow users → Store performance → Conversion analysis，按 Traffic source（Ads and referrals）+ UTM source/campaign 筛选。
+- `public/llms.txt` 里的商店链接保持不带 UTM（面向 AI 抓取器的文本，不产生真实点击）。
+- 新增推广位时按上表取 campaign，表里没有的位置先补一行再上链接。
+
 ## 部署到 Cloudflare Pages
 
 ### 前提条件

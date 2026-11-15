@@ -7,7 +7,7 @@ description: "PixTally is live on Google Play: chain crop, resize, compress, for
 image: "/images/blog/pixtally/feature-graphic.png"
 ---
 
-Today [PixTally](/products/pixtally) went live on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe) (Android 8.0+, free with ads + a one-time Pro). It's a batch image processor with one idea at its core: you should describe an image-editing task **once** and reuse it forever, instead of doing the same four-tap dance sixty times.
+Today [PixTally](/products/pixtally) went live on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) (Android 8.0+, free with ads + a one-time Pro). It's a batch image processor with one idea at its core: you should describe an image-editing task **once** and reuse it forever, instead of doing the same four-tap dance sixty times.
 
 ## The itch
 
@@ -41,6 +41,6 @@ Closed testing earned its keep. The ugliest bug class was threading: the ad SDK'
 
 Free: 3 saved recipes, 20-image batches, ads on. Pro is a one-time $4.99: unlimited recipes, unlimited batches, no ads. If PixTally saves you the one-by-one tap dance even once a week, it's worth five dollars — and it will never, ever upload your photos to find out.
 
-Install: **[play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe)** · Product site: **[pixtally.xiaoniubuniu.com](https://pixtally.xiaoniubuniu.com)**
+Install: **[play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article)** · Product site: **[pixtally.xiaoniubuniu.com](https://pixtally.xiaoniubuniu.com)**
 
 Next up: a workflow import/export format, and per-step undo in the editor. If you try it, tell me which built-in recipe you actually use — the numbers decide what gets a seventh slot.

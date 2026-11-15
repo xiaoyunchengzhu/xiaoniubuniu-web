@@ -46,7 +46,7 @@ const productSupport = [
       {
         label: "Get it on Google Play",
         desc: "Direct link to the Play Store listing.",
-        href: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop",
+        href: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dsupport_page",
         external: true,
       },
       {

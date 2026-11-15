@@ -10,7 +10,7 @@ tags: ["Android", "video downloader", "m3u8", "HLS", "media sniffing", "audio do
 description: "Android app that sniffs hidden videos, audio, images and files out of any web page — an m3u8/HLS downloader with AES-128 decryption, resume and batch save. No cloud, no account."
 link: "https://webmediascanner.xiaoniubuniu.com"
 cta_label: "Get it on Google Play"
-cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader"
+cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page"
 subline: "Android 8.0+ · Free to use · One-time Pro removes ads forever"
 highlights: ["Sniffs every request", "m3u8 → playable MP4", "Resume + batch save"]
 pricing: "free"
@@ -71,7 +71,7 @@ The app is free to use with ads. A one-time purchase (no subscription) removes a
 
 ## Get WebMedia: Video Downloader
 
-**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader)** · Product site with full documentation: **[webmediascanner.xiaoniubuniu.com](https://webmediascanner.xiaoniubuniu.com)**
+**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · Product site with full documentation: **[webmediascanner.xiaoniubuniu.com](https://webmediascanner.xiaoniubuniu.com)**
 
 Built with the same hands-on approach as everything else on this site — pure Java + Android Views, and a WebView doing the sniffing so what the scanner sees is exactly what the page sees. If you move files between your phone and computer after downloading, my other Android app [BrowserDrop](/products/browserdrop) hands them off over your own Wi-Fi.
 

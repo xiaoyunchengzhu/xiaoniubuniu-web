@@ -64,4 +64,4 @@ Remote access from outside the house — that needs a VPN or a real cloud, and a
 
 For the case that actually prompted it — *get these files onto that computer in this room, now, without a cable or an upload* — a phone that serves a folder to a browser is the shortest honest path. The hardware has been capable of it the whole time.
 
-BrowserDrop is free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop), Android 7+. One-time ad removal, no account, no backend.
+BrowserDrop is free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article), Android 7+. One-time ad removal, no account, no backend.

@@ -7,7 +7,7 @@ tags: ["launch", "Android", "media sniffing", "privacy", "indie dev"]
 description: "WebMedia: Video Downloader is live on Google Play: three detection engines sniff hidden media out of any page, on-device. Here's why I built it, why the sniffing had to happen on the phone, and why DRM is a hard line."
 ---
 
-Today [WebMedia: Video Downloader](/products/webmedia-video-downloader) went live on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader) (Android 8.0+, free). It opens a web page, watches every network request the page makes, and surfaces the media behind it — videos (including HLS/m3u8 assembled into one playable MP4), audio, images, files — with thumbnails, sizes and formats before you tap save.
+Today [WebMedia: Video Downloader](/products/webmedia-video-downloader) went live on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) (Android 8.0+, free). It opens a web page, watches every network request the page makes, and surfaces the media behind it — videos (including HLS/m3u8 assembled into one playable MP4), audio, images, files — with thumbnails, sizes and formats before you tap save.
 
 Before the "how I built it" tour, the two decisions that shaped everything else.
 
@@ -48,6 +48,6 @@ The idea traced straight back to my [demand-mining system](/blog/require-dis) �
 
 ## Get It
 
-**[Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader)** · [Product site & docs →](https://webmediascanner.xiaoniubuniu.com)
+**[Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article)** · [Product site & docs →](https://webmediascanner.xiaoniubuniu.com)
 
 One line I'll repeat everywhere this app goes: only download what you have the right to save. The tool sees what the browser fetched; what you do with it is yours to answer for.

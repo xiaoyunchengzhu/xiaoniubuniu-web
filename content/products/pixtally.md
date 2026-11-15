@@ -10,7 +10,7 @@ tags: ["Android", "batch photo resize", "image compressor", "WebP converter", "E
 description: "PixTally is an offline batch image processor for Android. Chain crop, resize, compress, WebP/JPG/PNG conversion and EXIF removal into one saved recipe, then run a whole batch in a single tap. No uploads, no account. Now live on Google Play."
 link: "https://pixtally.xiaoniubuniu.com"
 cta_label: "Get it on Google Play"
-cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe"
+cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page"
 subline: "Android 8.0+ · Free with ads · $4.99 one-time Pro · No account, no uploads"
 highlights: ["No uploads", "No account", "Originals untouched"]
 pricing: "free"
@@ -71,7 +71,7 @@ Free covers the core loop with two rails: up to 3 saved recipes, batches up to 2
 
 PixTally 1.4.0 is **live on Google Play** (Android 8.0+) — install, open, pick a recipe:
 
-**[play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe)**
+**[play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)**
 
 One bit of history: the app shipped its early versions under the name **ImageRecipe**; 1.4.0 is the first release branded **PixTally**. The package name stays as it is, so existing installs update in place — saved workflows, history and settings carry over untouched.
 
