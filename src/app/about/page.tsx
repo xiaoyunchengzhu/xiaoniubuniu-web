@@ -26,11 +26,11 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   // 在制产品列表（数据驱动，新产品发布后此页自动更新）；已发布的排前面
+  // 取消旧的 slice(0,3) 上限：产品已到 5 个，列全部
   const statusPriority = (s: string) => (s === "released" || s === "active" ? 0 : 1);
   const shippedProducts = getAllProducts()
     .filter((p) => p.status !== "archived")
-    .sort((a, b) => statusPriority(a.status) - statusPriority(b.status))
-    .slice(0, 3);
+    .sort((a, b) => statusPriority(a.status) - statusPriority(b.status));
 
   const personSchema = {
     "@context": "https://schema.org",
@@ -127,13 +127,18 @@ export default function AboutPage() {
           <section>
             <h2 className="text-xl font-bold text-gray-900 mb-3">Who I Am</h2>
             <p className="text-gray-600 leading-relaxed">
-              I&apos;m XiaoNiuBuNiu — an independent developer. One person, shipping
-              and owning my own apps, documenting the whole journey in public.
+              I&apos;m XiaoNiuBuNiu — an independent developer in the literal
+              sense: employed as a full-stack engineer by day, running a
+              one-person product workshop after hours. One person designs,
+              ships and owns every app here, and the whole journey is
+              documented in public.
             </p>
             <p className="text-gray-600 leading-relaxed mt-2">
-              Before going solo I spent 10 years as a full-stack engineer — Android
+              The decade before this workshop was spent as a full-stack
+              engineer — Android
               apps, Java backends, C++ computer vision, even drones controlled with
-              Raspberry Pi + Python. The proudest proof of going it alone: I once
+              Raspberry Pi + Python. The proudest proof of what one person can
+              carry: I once
               shipped{" "}
               <strong className="text-gray-900">100 white-label apps on a unified
               backend, single-handedly</strong>
@@ -141,9 +146,14 @@ export default function AboutPage() {
               person can carry an entire product line.
             </p>
             <p className="text-gray-600 leading-relaxed mt-2">
-              In 2026 I quit my job to build for myself. No hype, no pretense.
-              Everything I&apos;ve shipped so far works entirely on your device —
-              no accounts, no cloud servers.
+              I tried building full-time in 2026; today I&apos;m back to a day
+              job and the workshop runs part-time — the schedule changed, the
+              shipping didn&apos;t. Five products so far, still exploring,
+              still shipping. The bar I set myself is simple: build things that
+              genuinely help people, even if each one only removes a small
+              annoyance from someone&apos;s day. The whole pipeline — research,
+              code, iteration — is AI-assisted, with a human making every
+              product call. No hype, no pretense.
             </p>
             <p className="text-sm text-gray-400 leading-relaxed mt-3">
               The stack behind these apps: SwiftUI &amp; AppKit, Java &amp; Kotlin,
@@ -192,7 +202,8 @@ export default function AboutPage() {
               ))}
             </ul>
             <p className="text-sm text-gray-500 mt-3">
-              macOS and Android today; iOS and Windows on the roadmap.{" "}
+              macOS and Android today; more Android utilities and the first
+              web tools in the pipeline.{" "}
               <Link href="/products" className="text-brand-orange hover:underline">
                 All products →
               </Link>

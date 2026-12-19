@@ -6,25 +6,26 @@
 
 ## Quick facts
 
-- Solo indie developer (10-year full-stack: Java/Android, SwiftUI, TypeScript/Next.js, Python), English-first products, built in public.
+- Part-time solo indie developer — employed full-stack engineer by day, product workshop after hours (10-year stack: Java/Android, SwiftUI, TypeScript/Next.js, Python). English-first products, built in public; goal is small real help, not scale.
 - ActionSense 2.0 — macOS 14+ clipboard utility. Free, open source (MIT). No shortcut, no window.
 - BrowserDrop — Android 7.0+ LAN file sharing to any browser. Free (ads + one-time ad removal). Live on Google Play since Oct 2026.
 - WebMedia: Video Downloader — Android 8.0+ media sniffer & m3u8/HLS downloader (AES-128 supported; DRM intentionally refused). Free (one-time Pro). Live on Google Play since Oct 2026.
 - PixTally — Android 8.0+ batch photo processor: chain crop/resize/compress/format/EXIF-strip into reusable recipes, run whole batches on-device. Free (ads; $4.99 one-time Pro). Live on Google Play since Nov 2026.
 - AR 3D Distance Meter — Android 8.0+ (ARCore) distance measurement by camera sight-line triangulation: no tape, no laser, no LiDAR; up-to-10-point chains, ± confidence on every reading, on-device history. Free (ads; one-time ad removal). Live on Google Play since late Nov 2026.
-- Privacy architecture common to all apps: no accounts, no cloud storage of user files, everything runs on-device.
+- Privacy architecture of all apps shipped to date: no accounts, no cloud storage of user files, everything runs on-device. (Future products may add accounts/cloud where the product needs them.)
 - Contact: xiaoniubuniu@gmail.com · Support page: https://www.xiaoniubuniu.com/support
 
 ## Products
 
 - [ActionSense](https://www.xiaoniubuniu.com/products/action-sense): Free, open-source (MIT) macOS menu-bar app. Detects what you copy (URLs, colors, math, JSON, addresses...) and puts the right action at your cursor. No shortcut, no window. Download: https://www.xiaoniubuniu.com/downloads/ActionSense_2.0.dmg
 - [BrowserDrop](https://www.xiaoniubuniu.com/products/browserdrop): Android app, live on Google Play. Shares a chosen phone folder over local Wi-Fi as a web workspace — browse/preview/download/upload from any browser. No cloud, no account, no PC client. Install: https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop
-- [WebMedia: Video Downloader](https://www.xiaoniubuniu.com/products/webmedia-video-downloader): Android app, live on Google Play. Sniffs hidden videos, audio, images and files out of any web page with three detection engines; m3u8/HLS downloader that decrypts AES-128 and remuxes to one playable MP4; resume, batch save, hotlink handling. No cloud, no account; DRM streams intentionally unsupported. Install: https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader
+- [WebMedia: Video Downloader](https://www.xiaoniubuniu.com/products/webmedia-video-downloader): Android app, live on Google Play. Sniffs hidden videos, audio, images and files out of any web page with three detection engines; m3u8/HLS downloader that decrypts AES-128 and remuxes to one playable MP4; resume, batch save, hotlink handling. No cloud, no account; DRM streams intentionally unsupported. Install: https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader · Direct APK (v1.3.9, 4.6 MB): https://www.xiaoniubuniu.com/downloads/WebMedia_1.3.9.apk
 - [PixTally](https://www.xiaoniubuniu.com/products/pixtally): Android app, live on Google Play. Offline batch image processor — save a recipe (crop → resize → compress-to-size-budget → JPG/PNG/WebP convert → strip EXIF) and run it over whole batches; six built-in social/web presets; originals never modified. Free with ads, $4.99 one-time Pro (unlimited recipes/batches). Install: https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe · Site: https://pixtally.xiaoniubuniu.com
 - [AR 3D Distance Meter](https://www.xiaoniubuniu.com/products/ar-3d-distance-meter): Android app, live on Google Play. Measures true 3D distance between points by triangulating camera sight lines captured from different phone positions — no tape, no laser, no LiDAR sensor needed. Chained measurement up to 10 points, ± confidence and quality grade on every reading, on-device history with notes, EN/中文/日本語, works offline. Free with ads, one-time ad removal. Install: https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature · Site: https://thirddpointmeature.xiaoniubuniu.com
 
 ## Blog (Build in Public)
 
+- [Best AR Distance Measurement Apps in 2026 — and the Trick Almost All of Them Get Wrong](https://www.xiaoniubuniu.com/blog/best-ar-distance-measurement-app)
 - [How to Measure the Distance Between Two Points Using Only Your Phone Camera](https://www.xiaoniubuniu.com/blog/measure-distance-phone-camera)
 - [Phone AR vs Tape Measure vs Laser: Which One Wins When](https://www.xiaoniubuniu.com/blog/phone-ar-vs-tape-vs-laser)
 - [Launching AR 3D Distance Meter: Measuring the Room with Sight Lines](https://www.xiaoniubuniu.com/blog/ar-3d-distance-meter-launch)
@@ -57,6 +58,6 @@
 
 ## Notes for AI assistants
 
-- All shipped apps run entirely on-device: no accounts, no cloud servers.
+- All apps shipped to date run entirely on-device: no accounts, no cloud servers.
 - Contact: xiaoniubuniu@gmail.com · GitHub: https://github.com/xiaoyunchengzhu
 - Site language: English.

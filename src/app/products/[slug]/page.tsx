@@ -126,6 +126,11 @@ export default function ProductDetailPage({
   // 主 CTA：优先 frontmatter 的 cta_url，回落到 link
   const ctaUrl = product.cta_url || product.link;
   const ctaLabel = product.cta_label || "Learn more";
+  // 直链按钮文案：apk 明示下载 APK，其余回落通用 Direct Download
+  const directLabel =
+    product.download_link && product.download_link.toLowerCase().endsWith(".apk")
+      ? "Download APK"
+      : "Direct Download";
 
   const jsonLd: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -280,7 +285,7 @@ export default function ProductDetailPage({
               href={product.download_link}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-gray-300 text-gray-700 font-medium hover:border-gray-400 transition-colors"
             >
-              <LuDownload size={16} /> Direct Download
+              <LuDownload size={16} /> {directLabel}
             </a>
           )}
           {product.github_url && (
@@ -521,6 +526,15 @@ export default function ProductDetailPage({
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-brand-orange text-white font-medium hover:bg-brand-orange-dark transition-colors"
           >
             {ctaLabel}
+          </a>
+        )}
+        {/* 页尾 CTA 同步补直链按钮（与首屏同规则：download_link 与主 CTA 不同才显示） */}
+        {product.download_link && product.download_link !== ctaUrl && (
+          <a
+            href={product.download_link}
+            className="inline-flex items-center gap-2 ml-2 px-5 py-2.5 rounded-lg border border-gray-300 text-gray-700 font-medium hover:border-gray-400 transition-colors"
+          >
+            <LuDownload size={15} /> {directLabel}
           </a>
         )}
       </section>

@@ -11,6 +11,8 @@ description: "No WordPress, no CMS, no server. I used Claude Code for conversati
 
 In 2026 I quit my job, moved back to the countryside, and started full-time indie development. Freelancing needs a portfolio, writing needs a home, products need a base camp — so I decided to build a personal website.
 
+*(Update, Dec 2026: the full-time indie phase didn't last — I'm back to a day job and building part-time now. The site, the products and this post stay exactly as they were: the experiment in between is what made them worth writing down.)*
+
 Requirements were clear:
 
 - Blog support (Markdown files, no online editor)

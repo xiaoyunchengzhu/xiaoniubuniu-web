@@ -45,12 +45,16 @@ export default function HomePage() {
             Independent Software Maker
           </h1>
           <p className="text-brand-orange font-semibold text-lg md:text-xl mb-3">
-            Apps for macOS &amp; Android — shipped solo, in public
+            Five shipped products for macOS &amp; Android — built solo, in
+            public
           </p>
           <p className="text-gray-500 text-base md:text-lg leading-relaxed">
-            10 years full-stack, now building my own products one at a time.
-            Everything I&apos;ve shipped so far works entirely on your device
-            &mdash; no accounts, no cloud servers.
+            Ten years a full-stack engineer — employed by day, running this
+            one-person product workshop after hours. AI-assisted research,
+            coding and iteration, with a human making every product call. The
+            bar I set myself is simple: build things that genuinely help
+            people, even if the change is small. What&apos;s next is already in
+            the works; launches always appear here first.
           </p>
         </div>
 

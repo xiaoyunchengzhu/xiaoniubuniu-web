@@ -39,4 +39,4 @@ Want the practical version of this post — workflows, geometry tips, and what t
 
 ---
 
-*Get it on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) — free, Android 8.0+ on any ARCore-compatible device.*
+*Get it on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) or grab the [direct APK](/downloads/AR3DDistanceMeter_1.2.0.apk) (v1.2.0, same signed release build) — free, Android 8.0+ on any ARCore-compatible device.*

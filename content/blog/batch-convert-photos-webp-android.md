@@ -46,6 +46,6 @@ A 60-photo camera dump (avg 3.8 MB JPG, ~4000px) through the WebP recipe at 1600
 | `cwebp` + shell | yes | yes | script it | desktop-only |
 | [PixTally](/products/pixtally) | yes | yes | per-step | free (Pro $4.99 once for unlimited batches) |
 
-**Get it:** [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) · [pixtally.xiaoniubuniu.com](https://pixtally.xiaoniubuniu.com)
+**Get it:** [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) · [Direct APK](/downloads/PixTally_1.4.4.apk) (v1.4.4, same signed release build) · [pixtally.xiaoniubuniu.com](https://pixtally.xiaoniubuniu.com)
 
 Want the size targets for a specific platform instead? The [2026 social image size cheat sheet](/blog/social-media-image-sizes-cheat-sheet) has the numbers, and the same recipes apply.

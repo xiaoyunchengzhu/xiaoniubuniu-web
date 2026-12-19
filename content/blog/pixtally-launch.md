@@ -41,6 +41,6 @@ Closed testing earned its keep. The ugliest bug class was threading: the ad SDK'
 
 Free: 3 saved recipes, 20-image batches, ads on. Pro is a one-time $4.99: unlimited recipes, unlimited batches, no ads. If PixTally saves you the one-by-one tap dance even once a week, it's worth five dollars — and it will never, ever upload your photos to find out.
 
-Install: **[play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article)** · Product site: **[pixtally.xiaoniubuniu.com](https://pixtally.xiaoniubuniu.com)**
+Install: **[play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.imagerecipe&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article)** · **[Direct APK download →](/downloads/PixTally_1.4.4.apk)** (v1.4.4, 5.1 MB — the same signed release build, for sideloading where Play isn't available) · Product site: **[pixtally.xiaoniubuniu.com](https://pixtally.xiaoniubuniu.com)**
 
 Next up: a workflow import/export format, and per-step undo in the editor. If you try it, tell me which built-in recipe you actually use — the numbers decide what gets a seventh slot.

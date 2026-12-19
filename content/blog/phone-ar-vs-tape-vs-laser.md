@@ -51,4 +51,4 @@ If you want to try the phone leg of this table properly — including the geomet
 
 ---
 
-*The triangulation method in the table ships as [AR 3D Distance Meter](/products/ar-3d-distance-meter) — free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article), offline, one-time ad removal only.*
+*The triangulation method in the table ships as [AR 3D Distance Meter](/products/ar-3d-distance-meter) — free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) or via the [direct APK](/downloads/AR3DDistanceMeter_1.2.0.apk) (v1.2.0, same signed release build), offline, one-time ad removal only.*
