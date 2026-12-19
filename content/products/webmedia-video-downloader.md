@@ -11,7 +11,7 @@ description: "Android app that sniffs hidden videos, audio, images and files out
 link: "https://webmediascanner.xiaoniubuniu.com"
 cta_label: "Get it on Google Play"
 cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page"
-download_link: "/downloads/WebMedia_1.3.9.apk"
+download_link: "/downloads/WebMedia_1.3.10.apk"
 subline: "Android 8.0+ · Free to use · One-time Pro removes ads forever"
 highlights: ["Sniffs every request", "m3u8 → playable MP4", "Resume + batch save"]
 pricing: "free"
@@ -72,7 +72,7 @@ The app is free to use with ads. A one-time purchase (no subscription) removes a
 
 ## Get WebMedia: Video Downloader
 
-**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · **[Direct APK download →](/downloads/WebMedia_1.3.9.apk)** (v1.3.9, 4.6 MB — the same signed release build, for sideloading where Play isn't available) · Product site with full documentation: **[webmediascanner.xiaoniubuniu.com](https://webmediascanner.xiaoniubuniu.com)**
+**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · **[Direct APK download →](/downloads/WebMedia_1.3.10.apk)** (v1.3.10, 4.6 MB — the same signed release build, for sideloading where Play isn't available) · Product site with full documentation: **[webmediascanner.xiaoniubuniu.com](https://webmediascanner.xiaoniubuniu.com)**
 
 Built with the same hands-on approach as everything else on this site — pure Java + Android Views, and a WebView doing the sniffing so what the scanner sees is exactly what the page sees. If you move files between your phone and computer after downloading, my other Android app [BrowserDrop](/products/browserdrop) hands them off over your own Wi-Fi.
 
