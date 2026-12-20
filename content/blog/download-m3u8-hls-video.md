@@ -81,6 +81,14 @@ That's exactly what I built [WebMedia: Video Downloader](/products/webmedia-vide
 - Hotlink-protected segments work, because the page's `Referer` and cookies ride along with every request.
 - Big files **resume** over HTTP Range instead of restarting when the Wi-Fi hiccups.
 
+What that list actually looks like mid-session — media grouped by type, per-item status badges, batch controls on top:
+
+![Scan results: videos, images and files from one page grouped and tagged with download state](/images/products/webmedia-video-downloader/screenshot_5.jpg)
+
+And here's the same loop moving, in 35 seconds of on-device footage:
+
+[Walkthrough: paste, scroll, catch the stream, download it as one MP4](/videos/webmedia-video-downloader-demo.mp4)
+
 It's free on [Google Play](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.mediadownloader&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dblog_article) (Android 8.0+), and the whole pipeline runs on-device — no server ever sees your links.
 
 ## What None of These Methods Can (or Should) Do

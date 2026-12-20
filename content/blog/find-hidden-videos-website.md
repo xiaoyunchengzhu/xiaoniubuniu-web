@@ -54,6 +54,12 @@ What works: an app that opens the page in a **real browser on your phone** and w
 
 That's the core of [WebMedia: Video Downloader](/products/webmedia-video-downloader), the Android app I shipped. Paste (or just copy) a link, and while its WebView loads the page like any browser, three engines sweep what comes back:
 
+![The scan entry point: one URL field, and a plain statement that scanning happens locally on-device](/images/products/webmedia-video-downloader/screenshot_6.jpg)
+
+See it live — the 35-second version of "open a page and watch its media appear":
+
+[Sniffing a page in real time — on-device demo](/videos/webmedia-video-downloader-demo.mp4)
+
 | Engine | Catches |
 |---|---|
 | Network interception | Every request — JS-loaded players, lazy images, signed CDN links |

@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import type { AnchorHTMLAttributes } from "react";
+import type { ExtraProps } from "react-markdown";
 import {
   getAllProductSlugs,
   getProductBySlug,
   getAllProducts,
 } from "@/lib/products";
 import { statusLabels } from "@/lib/product-constants";
-import { slugifyHeading } from "@/lib/utils";
+import { slugifyHeading, VIDEO_POSTERS } from "@/lib/utils";
+import InlineVideo from "@/components/InlineVideo";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
@@ -24,6 +27,27 @@ const licenseUrls: Record<string, string> = {
 function linkTargetProps(href?: string) {
   const isExternal = !!href && /^https?:\/\//.test(href);
   return isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {};
+}
+
+// 正文里的 .mp4 链接 → 原生播放器（自托管演示视频，不引入第三方脚本）
+function MdA({
+  children,
+  href,
+  ...props
+}: AnchorHTMLAttributes<HTMLAnchorElement> & ExtraProps) {
+  if (typeof href === "string" && href.endsWith(".mp4")) {
+    return (
+      <InlineVideo
+        src={href}
+        label={typeof children === "string" ? children : undefined}
+      />
+    );
+  }
+  return (
+    <a href={href} {...linkTargetProps(href)} {...props}>
+      {children}
+    </a>
+  );
 }
 
 // 从 react-markdown children 取纯文本（用于标题锚点 id）
@@ -226,6 +250,29 @@ export default function ProductDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {(() => {
+        // 正文内嵌自托管演示视频 → VideoObject 结构化数据
+        const vm = product.content.match(/\((\/videos\/[^)]+\.mp4)\)/);
+        if (!vm) return null;
+        return (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: `${product.title} — on-device demo`,
+                description: product.description,
+                thumbnailUrl: `https://www.xiaoniubuniu.com${
+                  VIDEO_POSTERS[vm[1]] ?? "/images/common/photo-work.jpg"
+                }`,
+                uploadDate: product.date,
+                contentUrl: `https://www.xiaoniubuniu.com${vm[1]}`,
+              }),
+            }}
+          />
+        );
+      })()}
 
       {/* ===== Hero ===== */}
       <section className="max-w-2xl mx-auto px-4 pt-16 pb-8 text-center">
@@ -379,13 +426,7 @@ export default function ProductDetailPage({
                   </code>
                 );
               },
-              a({ children, href, ...props }) {
-                return (
-                  <a href={href} {...linkTargetProps(href)} {...props}>
-                    {children}
-                  </a>
-                );
-              },
+              a: MdA,
               // GEO：标题带锚点 id，供 AI/搜索引擎按小节深链引用
               h2({ children }) {
                 const id = slugifyHeading(headingPlainText(children));
@@ -411,15 +452,7 @@ export default function ProductDetailPage({
             </h3>
             <div className="text-sm text-blue-700 prose-blue prose-sm">
               <ReactMarkdown
-                components={{
-                  a({ children, href, ...props }) {
-                    return (
-                      <a href={href} {...linkTargetProps(href)} {...props}>
-                        {children}
-                      </a>
-                    );
-                  },
-                }}
+                components={{ a: MdA }}
               >
                 {tipsContent}
               </ReactMarkdown>
@@ -443,15 +476,7 @@ export default function ProductDetailPage({
                 </summary>
                 <div className="px-5 pb-4 text-sm text-gray-600 leading-relaxed prose-sm">
                   <ReactMarkdown
-                    components={{
-                      a({ children, href, ...props }) {
-                        return (
-                          <a href={href} {...linkTargetProps(href)} {...props}>
-                            {children}
-                          </a>
-                        );
-                      },
-                    }}
+                    components={{ a: MdA }}
                   >
                     {faq.a}
                   </ReactMarkdown>

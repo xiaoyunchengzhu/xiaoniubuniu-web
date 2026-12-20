@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getAllPostSlugs, getPostBySlug, getAllPosts } from "@/lib/blog";
-import { getReadingTime, extractToc, slugifyHeading } from "@/lib/utils";
+import { getReadingTime, extractToc, slugifyHeading, VIDEO_POSTERS } from "@/lib/utils";
+import InlineVideo from "@/components/InlineVideo";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
@@ -171,6 +172,22 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
     ],
   };
 
+  // 正文内嵌的自托管演示视频（/videos/*.mp4 链接）→ VideoObject 结构化数据
+  const videoMatch = post.content.match(/\((\/videos\/[^)]+\.mp4)\)/);
+  const videoJsonLd = videoMatch
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        name: post.title,
+        description: post.description,
+        thumbnailUrl: `https://www.xiaoniubuniu.com${
+          VIDEO_POSTERS[videoMatch[1]] ?? "/images/common/photo-work.jpg"
+        }`,
+        uploadDate: post.date,
+        contentUrl: `https://www.xiaoniubuniu.com${videoMatch[1]}`,
+      }
+    : null;
+
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       {/* JSON-LD */}
@@ -188,6 +205,12 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {videoJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
+        />
+      )}
 
       {/* 桌面端两栏：正文 + TOC 侧边栏 */}
       <div className="flex gap-10 lg:gap-16">
@@ -275,8 +298,16 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                     </code>
                   );
                 },
-                // 站内链接同标签页跳转，只有外链才新标签页打开
+                // 正文里的 .mp4 链接 → 原生播放器（自托管演示视频）
                 a({ children, href, ...props }) {
+                  if (typeof href === "string" && href.endsWith(".mp4")) {
+                    return (
+                      <InlineVideo
+                        src={href}
+                        label={typeof children === "string" ? children : undefined}
+                      />
+                    );
+                  }
                   const isExternal = !!href && /^https?:\/\//.test(href);
                   return (
                     <a

@@ -34,6 +34,8 @@ Polycam, Scaniverse and kin: build a full 3D model, then measure inside it. Accu
 ### 4. The Triangulation Upstarts (plane-free measurement)
 Very few apps do this: you capture a point from *several phone positions*, each sighting becomes a 3D ray, and least squares solves where the rays cross — the point's true coordinates, at any height, no planes involved. Two solved points give the straight-line spatial distance even when no floor path exists between them. I call the category **plane-free distance measurement**, because the one-question test for it is simple: can it measure point-to-point when neither point touches the floor? This is the school my [launch post](/blog/ar-3d-distance-meter-launch) explains, and the one that survived contact with the questions people actually ask ("will the sofa fit *through* the corner, what's the *line-of-sight* distance").
 
+![Chained points in practice: every segment plus the path total](/images/products/ar-3d-distance-meter/measure-chain.jpg)
+
 ## Side-by-Side
 
 | | Plane ruler | Photo guesser | LiDAR scanner | Triangulation |

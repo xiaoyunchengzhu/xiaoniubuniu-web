@@ -34,6 +34,14 @@ Imagine pinning a string to the target and holding the other end at your eye —
 4. **Confirm the point, then chain.** Lock the first endpoint and repeat on the second — you can chain up to 10 points in one run and get every segment plus the total path (room perimeters, fence lines, furniture from corner to corner).
 5. **Keep the record.** Each reading stores with its ± confidence and a note field; everything stays on-device, deletable line by line.
 
+Watch the crossing happen rather than hoping it did:
+
+![Three sight rays from different positions converging on one solved point](/images/products/ar-3d-distance-meter/measure-rays.jpg)
+
+And the payoff — a real reading from a real room, both endpoints floating off the floor:
+
+![Finished measurement: a 303 mm vertical span on a wall-mounted screen, total shown with undo](/images/products/ar-3d-distance-meter/measure-speaker.jpg)
+
 Two habits that separate good numbers from garbage: *spread your positions around the target, not along one line toward it*, and *don't shoot a target closer than about arm's length from where ARCore first locked on* — near points are fine, but the crossing angle collapses when you can only stand in one spot.
 
 ## What This Beats a Tape Measure At

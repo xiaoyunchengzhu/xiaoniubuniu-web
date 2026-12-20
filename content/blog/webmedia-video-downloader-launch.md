@@ -23,6 +23,10 @@ A real browser on your phone sees exactly what your phone's browser sees. So the
 
 ![Browsing a page while the scanner watches requests](/images/products/webmedia-video-downloader/screenshot_1.jpg)
 
+The whole flow in 35 seconds — paste a page, scroll, watch media surface live, download, play:
+
+[WebMedia: Video Downloader — on-device demo walkthrough](/videos/webmedia-video-downloader-demo.mp4)
+
 The privacy story wrote itself from this architecture: there is no backend. Scans, history, results — all in the app's private storage. Uninstalling deletes everything because there was never anything elsewhere to delete. The Play data-safety form is boring, which is the point.
 
 ## Decision 2: DRM Is a Feature Boundary, Not a TODO List

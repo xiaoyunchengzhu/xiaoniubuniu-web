@@ -23,8 +23,10 @@ app_category: "UtilitiesApplication"
 screenshots:
   - "/images/products/ar-3d-distance-meter/home.jpg"
   - "/images/products/ar-3d-distance-meter/measure-aim.jpg"
+  - "/images/products/ar-3d-distance-meter/measure-speaker.jpg"
   - "/images/products/ar-3d-distance-meter/measure-rays.jpg"
   - "/images/products/ar-3d-distance-meter/measure-chain.jpg"
+  - "/images/products/ar-3d-distance-meter/verify-laptop-tape.jpg"
 ---
 
 A photo can't tell you how far away something is — depth is lost the moment the shutter fires. **AR 3D Distance Meter** gets it back without a tape, a laser, or a LiDAR sensor: you photograph the same point from a few different spots, and the geometry of your sightings solves its real 3D coordinates.

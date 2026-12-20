@@ -40,6 +40,8 @@ Most apps marketed as AR rulers drag a **virtual ground plane** across your came
 
 ![Chain mode: every segment plus the total path](/images/products/ar-3d-distance-meter/measure-chain.jpg)
 
+![On-device history: each reading kept with its confidence grade and notes](/images/products/ar-3d-distance-meter/history.jpg)
+
 ## Rules of Thumb
 
 - **You're cutting something?** Tape or laser — and mark twice.

@@ -35,6 +35,12 @@ export function slugifyHeading(text: string): string {
     .replace(/[^\w一-鿿-]/g, "");
 }
 
+// 自托管演示视频的封面帧对照表（blog/产品页渲染 mp4 播放器与 VideoObject 共用）
+export const VIDEO_POSTERS: Record<string, string> = {
+  "/videos/webmedia-video-downloader-demo.mp4":
+    "/images/products/webmedia-video-downloader/video-poster.jpg",
+};
+
 export function extractToc(content: string): TocItem[] {
   const headingRegex = /^(#{2,3})\s+(.+)$/gm;
   const items: TocItem[] = [];

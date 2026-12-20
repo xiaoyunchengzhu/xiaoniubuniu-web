@@ -87,7 +87,8 @@ https://play.google.com/store/apps/details?id=<包名>&referrer=utm_source%3Dxia
 | --- | --- |
 | 首页 | `main_homepage` |
 | 产品介绍页（含 frontmatter `cta_url` 与正文链接） | `product_page` |
-| 博客文章 | `blog_article` |
+| 博客文章（默认） | `blog_article` |
+| 博客文章（单篇独立投放，如 no-download-button 篇） | `blog_no_download_button` |
 | 工具页面 | `tools_page` |
 | 页脚推荐 | `footer_link` |
 | Support 支持页 | `support_page` |
@@ -97,6 +98,7 @@ https://play.google.com/store/apps/details?id=<包名>&referrer=utm_source%3Dxia
 - BrowserDrop — `com.xiaoniubuniu.browserdrop`
 - WebMedia: Video Downloader — `com.xiaoniubuniu.mediadownloader`
 - PixTally — `com.xiaoniubuniu.imagerecipe`
+- AR 3D Distance Meter — `com.xiaoniubuniu.thirddpointmeature`
 
 注意事项：
 

@@ -17,6 +17,10 @@ The geometric truth is simple: **a photo loses depth, but your phone knows where
 
 ![Helper lines show captured rays crossing — the solved point converges on the target](/images/products/ar-3d-distance-meter/measure-rays.jpg)
 
+And when the app says "mm-to-cm, depending on your geometry," I want receipts in the product too — so the standard dev test is solving a dimension, then verifying it against the tape itself:
+
+![A solved dimension checked against the tape measure — the honesty test every reading should pass](/images/products/ar-3d-distance-meter/verify-laptop-tape.jpg)
+
 ## Decision 1: Show the Error Bar, Not Just the Number
 
 The feature I'm most pleased with isn't the math — it's the honesty. Every reading ships with a ± confidence and a quality grade, computed from how well your rays actually crossed (fit residual) and how well-spread your positions were. If you shot the same target from three spots two steps apart, the app tells you that geometry adds nothing and asks you to move, instead of confidently printing garbage.
