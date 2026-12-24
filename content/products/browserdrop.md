@@ -11,7 +11,7 @@ link: "https://browserdrop.xiaoniubuniu.com"
 image: "/images/products/browserdrop/feature_graphic.png"
 cta_label: "Get it on Google Play"
 cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page"
-download_link: "/downloads/BrowserDrop_1.3.4.apk"
+download_link: "/downloads/BrowserDrop_1.3.5.apk"
 subline: "Android · No account needed · Ad-supported, one-tap ad removal"
 highlights: ["No cloud", "No account", "No PC client"]
 pricing: "free"
@@ -60,13 +60,23 @@ Everything happens over plain local HTTP inside your network. **Files never touc
 
 BrowserDrop has left beta and is **live on Google Play** (Android 7.0+) — no opt-in, no test group, just install:
 
-**[play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · **[Direct APK download →](/downloads/BrowserDrop_1.3.4.apk)** (v1.3.4, 4.5 MB — the same signed release build, for sideloading where Play isn't available)
+**[play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.browserdrop&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · **[Direct APK download →](/downloads/BrowserDrop_1.3.5.apk)** (v1.3.5, 4.5 MB — the same signed release build, for sideloading where Play isn't available)
 
 The public release (1.2.0) carries Google AdMob ads plus a one-time Remove Ads purchase: ads use only your device's resettable advertising ID, your shared files are never involved, and the privacy policy spells all of this out. Beyond the ads, it is the same app the beta testers ran — no account, no cloud, nothing leaving your Wi-Fi.
 
 Thanks to the testers who stress-ran it against aggressive OEM battery killers and flaky home networks; that beta shook out more real-world bugs than any emulator session ever could.
 
 Product site with full documentation: **[browserdrop.xiaoniubuniu.com](https://browserdrop.xiaoniubuniu.com)**
+
+## Version history
+
+### 1.3.5 (December 2026)
+- **Oops-proof uploads.** Sent the wrong file? The browser upload panel now has a **Remove** button next to each file you sent in this session — deletes it from your phone without you walking over to it. Only files uploaded during the current sharing session can be removed this way; whatever already lives on your phone stays untouchable from the web side, and if you move or rename the file on the phone, the web loses that privilege automatically.
+- A quick 3-step guide shows the first time sharing starts (pick folder → scan → transfer). Skippable, never repeats.
+- Reliability groundwork: transfer funnel analytics (bucketed counts only, same privacy line as 1.3.4) and cache fixes so the browser list updates instantly after a delete.
+
+### 1.3.4 (December 2026)
+- Internal analytics groundwork: Firebase event counts for the share flow — bucketed counters only (file-size ranges, session durations, success/failure codes). No filenames, no paths, no file contents, no IP addresses are ever uploaded.
 
 ## What's Next
 
