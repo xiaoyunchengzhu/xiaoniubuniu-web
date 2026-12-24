@@ -6,7 +6,7 @@ category: "mobile"
 featured: true
 tagline: "Plane-free distance measurement — no tape, no LiDAR, no virtual floor."
 pricing_model: "ads_one_time_unlock"
-updated_at: "2026-12-13"
+updated_at: "2026-12-24"
 icon: "/images/products/ar-3d-distance-meter/icon_256.png"
 image: "/images/products/ar-3d-distance-meter/feature_graphic.jpg"
 platforms: ["Android"]
@@ -15,7 +15,7 @@ description: "Android AR app that measures real 3D distance between two points b
 link: "https://thirddpointmeature.xiaoniubuniu.com"
 cta_label: "Get it on Google Play"
 cta_url: "https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page"
-download_link: "/downloads/AR3DDistanceMeter_1.2.0.apk"
+download_link: "/downloads/AR3DDistanceMeter_1.3.0.apk"
 subline: "Android 8.0+ (ARCore) · No account needed · Ad-supported, one-tap ad removal"
 highlights: ["Plane-free 3D", "± confidence on every reading", "Works fully offline"]
 pricing: "free"
@@ -77,7 +77,14 @@ The app is free and ad-supported (banner + occasional interstitial). A single on
 
 Step-by-step workflows and the geometry habits that keep error bars small are in [How to Measure the Distance Between Two Points Using Only Your Phone Camera](/blog/measure-distance-phone-camera); for how this method stacks up against physical tools, see [Phone AR vs Tape vs Laser](/blog/phone-ar-vs-tape-vs-laser).
 
-**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · **[Direct APK download →](/downloads/AR3DDistanceMeter_1.2.0.apk)** (v1.2.0, 8.4 MB — the same signed release build, for sideloading where Play isn't available) · [Product site](https://thirddpointmeature.xiaoniubuniu.com) · [Privacy policy](https://thirddpointmeature.xiaoniubuniu.com/privacy-policy)
+**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.xiaoniubuniu.thirddpointmeature&referrer=utm_source%3Dxiaoniubuniu%26utm_medium%3Dreferral%26utm_campaign%3Dproduct_page)** · **[Direct APK download →](/downloads/AR3DDistanceMeter_1.3.0.apk)** (v1.3.0, 8.8 MB — the same signed release build, for sideloading where Play isn't available) · [Product site](https://thirddpointmeature.xiaoniubuniu.com) · [Privacy policy](https://thirddpointmeature.xiaoniubuniu.com/privacy-policy)
+
+## Version history
+
+- **1.3.0** — Privacy-preserving flow analytics: anonymous counts of where measurement sessions stall or lose AR tracking (event names and counters only — no coordinates, notes, images or device identifiers are ever uploaded). Measurement, history and UI are unchanged.
+- **1.2.0** — Renamed to AR 3D Distance Meter.
+- **1.1.0** — Locked points are anchored in space, so they stop drifting when ARCore re-refines tracking after you move; sighting rays drawn longer for clearer aiming feedback; "Contact email" in Settings now opens your mail app directly.
+- **1.0.0** — First release: plane-free point-to-point measurement by multi-view ray triangulation, chained mode up to 10 points, ± confidence and quality grade on every reading, on-device history, mm / cm / m, EN / 中文 / 日本語.
 
 ## FAQ
 
